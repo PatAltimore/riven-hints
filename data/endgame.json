@@ -6,34 +6,69 @@
   "stops": [
     {
       "id": "endgame-1",
-      "title": "Sticking point 1",
-      "vagueTitle": "Sticking point 1",
+      "title": "Before the last step",
+      "vagueTitle": "Not yet",
       "needsFirst": [],
       "hints": [
         {
           "level": 1,
           "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 1”. Replace this in data/."
+          "text": "Open this when you think you are ready to finish. Save a separate game now and keep it."
         },
         {
           "level": 2,
           "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 1”. Replace this in data/."
+          "text": "Look back over the people you have met: the man in the study, the woman in the cell, and the book you carry."
         },
         {
           "level": 3,
           "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 1”. Replace this in data/."
+          "text": "The last step on Temple Island can be taken too early, and it will not stop you."
         },
         {
           "level": 4,
           "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 1”. Replace this in data/."
+          "text": "The good route depends on two people: one must be shut away and the other set free before you act."
         },
         {
           "level": 5,
           "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 1”. Replace this in data/."
+          "text": "Check all of these: Gehn is trapped in the trap book; you have visited Catherine on Prison Island and she has gone free; you have the five numbers from her journal; and the marble domes are powered. Do not touch the trap book again. If all are true, go to “The strange device near the cage” under Temple Island."
+        }
+      ]
+    },
+    {
+      "id": "endgame-2",
+      "title": "After the last step",
+      "vagueTitle": "What comes next",
+      "needsFirst": [
+        "endgame-1"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Only once the device on Temple Island has done its work."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Stay where you are and watch."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Events play out around you."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "What you did earlier now decides what you see."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "No guide checked for these hints describes anything you must press after the glass breaks, so watch and listen to the end. If the ending goes badly, load the save you made and go back over the checklist in “Before the last step”."
         }
       ]
     }
