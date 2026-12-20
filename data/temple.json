@@ -13,27 +13,272 @@
         {
           "level": 1,
           "kind": "ready",
-          "text": "Placeholder ready hint for “The rotating room”. Replace this in data/."
+          "text": "Yes. You can start on this as soon as you find the gold room. You won’t finish with the room in one go."
         },
         {
           "level": 2,
           "kind": "where",
-          "text": "Placeholder where hint for “The rotating room”. Replace this in data/."
+          "text": "Look beside the entrance for a button, and pay attention to what changes outside the doorways after you press it."
         },
         {
           "level": 3,
           "kind": "notice",
-          "text": "Placeholder notice hint for “The rotating room”. Replace this in data/."
+          "text": "The room has five sides but only a couple of doors. The room turns; the passages around it stay put."
         },
         {
           "level": 4,
           "kind": "connect",
-          "text": "Placeholder connect hint for “The rotating room”. Replace this in data/."
+          "text": "Each press lines the doors up with different passages. Your first aim is a wall that shows you something new, and then another way in from outside."
         },
         {
           "level": 5,
           "kind": "answer",
-          "text": "Placeholder answer hint for “The rotating room”. Replace this in data/."
+          "text": "Press the rotation button 4 times, until you face a dark wall with a peephole. Look through it. Then leave and head down the far side of the hill."
+        }
+      ]
+    },
+    {
+      "id": "temple-3",
+      "title": "The locked gate",
+      "vagueTitle": "A way that is shut",
+      "needsFirst": [
+        "temple-1"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Yes. Everything you need is right in front of you."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Check the whole gateway, from top to bottom."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "The gate itself won’t budge. Look at what is below its lower edge."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "You don’t have to open it to get past it."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Click low, at the bottom of the gate, to duck underneath. Follow the cave; it brings you back into the gold room from another side."
+        }
+      ]
+    },
+    {
+      "id": "temple-4",
+      "title": "Past the gold room",
+      "vagueTitle": "Finding the way on",
+      "needsFirst": [
+        "temple-3"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Yes, once you have been past the locked gate."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Back in the gold room and the passages around it, look for switches as well as the rotation button."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Each switch you find and each turn of the room opens a different route. Check where the doorways lead after every change."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Work outwards in stages: turn the room, walk through, throw the switch you find on the far side, come back and turn again. The goal is a doorway that leads to a bridge."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "After your first 4 presses and the trip under the gate: go out, flip the switch you find, and press the rotation button 2 times. Go through, flip the next switch and press 2 more. Return to the first button and press 2 more. Guides order these steps a little differently, so if the bridge doesn’t appear, press once at a time and walk through to look."
+        }
+      ]
+    },
+    {
+      "id": "temple-5",
+      "title": "The big dome across the bridge",
+      "vagueTitle": "A large building with pipes",
+      "needsFirst": [
+        "temple-4"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Partly. You can set things up now, but you will be back here much later."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Look at the pipes around and inside the dome, and follow the catwalk. Valves and levers sit along the way."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "The pipes carry steam. Each lever or valve chooses which pipe gets it."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Bridges and lifts here need steam. Follow a pipe to see what it feeds, and send the steam towards the thing you want to move."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Follow the catwalk. At each pipe lever, switch it to the other pipe. At the pair of valves by the bridge, one guide turns the first left and the second right. Guides disagree on the exact number of levers, so switch each one you meet and check what has started to work."
+        }
+      ]
+    },
+    {
+      "id": "temple-6",
+      "title": "The big door in the tunnel",
+      "vagueTitle": "A great door",
+      "needsFirst": [
+        "temple-4"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Yes, as soon as you can reach the tunnel beyond the bridge."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Before you fuss with the door, try the side door partway along the tunnel."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "The room off the tunnel has a seat and viewing equipment with controls. One of them does something you won’t see from where you stand."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "The control in that room works the large door farther on."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "In the side room, try the levers and switches by the seat and the red-and-gold viewer (guides disagree on which one does it). Then continue down the tunnel to the room of pillars, where the door should now be open. Press the blue button to call the vehicle. Once aboard, turn it around with the left control and go with the middle one."
+        }
+      ]
+    },
+    {
+      "id": "temple-7",
+      "title": "The catwalk with gaps",
+      "vagueTitle": "A broken path",
+      "needsFirst": [
+        "temple-5"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Not on your first visit. Come back after you have explored the other islands."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Follow the dome catwalk to its end, and look for controls near each place where the path breaks off."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "The missing pieces aren’t gone. They are lowered, and each has its own control."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Raise one section, cross it, and use it to reach the control for the next."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Turn the wheel at the end of the catwalk to raise the first section. Cross, turn left at the doorway out of the dome, and use the switch on the right to raise the bridge ahead. Go back across, take the opening on the right, and raise the last missing piece with the button by the door. Open the next door, go through the rotating room, press the rotation button once or twice until you line up with the raised ramp, and walk up."
+        }
+      ]
+    },
+    {
+      "id": "temple-8",
+      "title": "The marbles and the grid",
+      "vagueTitle": "A grid of small holes",
+      "needsFirst": [
+        "temple-7"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Only if you have found, on other islands, both where each fire marble dome is and which colour belongs to each. If not, keep exploring."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "You need two things you have seen elsewhere: a map that shows the domes, and a place that shows a colour for each dome."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "The grid is a map. Its big squares match the sectors of the islands, and each small hole is one spot within a sector. There is one marble you won’t need."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "For each of the five domes, find its island on the grid, then its exact spot inside that square, and put that dome’s colour there. Afterwards you have to switch the machine on."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Leave yellow out. Within each island’s square, counting rows from the top and columns from the left as the guide does: Temple green, row 1, column 1. Jungle red, row 2, column 4. Plateau orange, row 2, column 1. Crater purple, row 4, column 2. Prison blue, row 1, column 2. Then pull the lever and press the button it was covering. If nothing roars into life, check each spot against the map: the colour and spot details come from limited sources."
+        }
+      ]
+    },
+    {
+      "id": "temple-9",
+      "title": "The spinning dome",
+      "vagueTitle": "Something that will not hold still",
+      "needsFirst": [
+        "temple-8"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Only after the marble grid is working, and you will need a set of numbers from a book on another island."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Find the small viewing device near the dome."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "The viewer flickers past symbols, and there is a button on top. One symbol looks different from the rest."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Pressing at the right moment holds the dome still. The dome then wants a code that someone wrote down in their own notes."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Look into the viewer and press the top button when the gold symbol shows, repeating until the dome stops and opens. Enter the five D’ni numbers from Gehn’s lab book on Crater Island, using the sliders. The code is different in every game, so read your own copy."
         }
       ]
     },
@@ -46,225 +291,27 @@
         {
           "level": 1,
           "kind": "ready",
-          "text": "Placeholder ready hint for “The strange device near the cage”. Replace this in data/."
+          "text": "Not until near the very end. You need a code from a journal you receive much later. Save your game before you try this: it leads to an ending, and which one depends on what you have done elsewhere."
         },
         {
           "level": 2,
           "kind": "where",
-          "text": "Placeholder where hint for “The strange device near the cage”. Replace this in data/."
+          "text": "Look down, at the cover below the device."
         },
         {
           "level": 3,
           "kind": "notice",
-          "text": "Placeholder notice hint for “The strange device near the cage”. Replace this in data/."
+          "text": "The cover has five buttons, and you have seen five numbers written down. The device also needs steam, and something holds it in place."
         },
         {
           "level": 4,
           "kind": "connect",
-          "text": "Placeholder connect hint for “The strange device near the cage”. Replace this in data/."
+          "text": "The code opens the cover. After that the device has to be lowered, a step at a time, onto what is underneath."
         },
         {
           "level": 5,
           "kind": "answer",
-          "text": "Placeholder answer hint for “The strange device near the cage”. Replace this in data/."
-        }
-      ]
-    },
-    {
-      "id": "temple-3",
-      "title": "Sticking point 3",
-      "vagueTitle": "Sticking point 3",
-      "needsFirst": [],
-      "hints": [
-        {
-          "level": 1,
-          "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 3”. Replace this in data/."
-        },
-        {
-          "level": 2,
-          "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 3”. Replace this in data/."
-        },
-        {
-          "level": 3,
-          "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 3”. Replace this in data/."
-        },
-        {
-          "level": 4,
-          "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 3”. Replace this in data/."
-        },
-        {
-          "level": 5,
-          "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 3”. Replace this in data/."
-        }
-      ]
-    },
-    {
-      "id": "temple-4",
-      "title": "Sticking point 4",
-      "vagueTitle": "Sticking point 4",
-      "needsFirst": [],
-      "hints": [
-        {
-          "level": 1,
-          "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 4”. Replace this in data/."
-        },
-        {
-          "level": 2,
-          "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 4”. Replace this in data/."
-        },
-        {
-          "level": 3,
-          "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 4”. Replace this in data/."
-        },
-        {
-          "level": 4,
-          "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 4”. Replace this in data/."
-        },
-        {
-          "level": 5,
-          "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 4”. Replace this in data/."
-        }
-      ]
-    },
-    {
-      "id": "temple-5",
-      "title": "Sticking point 5",
-      "vagueTitle": "Sticking point 5",
-      "needsFirst": [],
-      "hints": [
-        {
-          "level": 1,
-          "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 5”. Replace this in data/."
-        },
-        {
-          "level": 2,
-          "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 5”. Replace this in data/."
-        },
-        {
-          "level": 3,
-          "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 5”. Replace this in data/."
-        },
-        {
-          "level": 4,
-          "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 5”. Replace this in data/."
-        },
-        {
-          "level": 5,
-          "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 5”. Replace this in data/."
-        }
-      ]
-    },
-    {
-      "id": "temple-6",
-      "title": "Sticking point 6",
-      "vagueTitle": "Sticking point 6",
-      "needsFirst": [],
-      "hints": [
-        {
-          "level": 1,
-          "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 6”. Replace this in data/."
-        },
-        {
-          "level": 2,
-          "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 6”. Replace this in data/."
-        },
-        {
-          "level": 3,
-          "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 6”. Replace this in data/."
-        },
-        {
-          "level": 4,
-          "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 6”. Replace this in data/."
-        },
-        {
-          "level": 5,
-          "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 6”. Replace this in data/."
-        }
-      ]
-    },
-    {
-      "id": "temple-7",
-      "title": "Sticking point 7",
-      "vagueTitle": "Sticking point 7",
-      "needsFirst": [],
-      "hints": [
-        {
-          "level": 1,
-          "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 7”. Replace this in data/."
-        },
-        {
-          "level": 2,
-          "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 7”. Replace this in data/."
-        },
-        {
-          "level": 3,
-          "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 7”. Replace this in data/."
-        },
-        {
-          "level": 4,
-          "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 7”. Replace this in data/."
-        },
-        {
-          "level": 5,
-          "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 7”. Replace this in data/."
-        }
-      ]
-    },
-    {
-      "id": "temple-8",
-      "title": "Sticking point 8",
-      "vagueTitle": "Sticking point 8",
-      "needsFirst": [],
-      "hints": [
-        {
-          "level": 1,
-          "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 8”. Replace this in data/."
-        },
-        {
-          "level": 2,
-          "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 8”. Replace this in data/."
-        },
-        {
-          "level": 3,
-          "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 8”. Replace this in data/."
-        },
-        {
-          "level": 4,
-          "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 8”. Replace this in data/."
-        },
-        {
-          "level": 5,
-          "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 8”. Replace this in data/."
+          "text": "Enter the five numbers from Catherine’s journal (yours may differ from any guide), pressing each button as many times as its number, left to right. Pull the handle to open the cover. Release the pin on the left support, flip the right lever down, and press the button below it again and again until the glass breaks. If it won’t move, the power is off: go through the gold room towards the bridge, go down and under the gate, and pull the lever beyond it."
         }
       ]
     }
