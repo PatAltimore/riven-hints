@@ -1,0 +1,131 @@
+/* An explorer's journal: parchment pages and brass fittings over deep water. System fonts only, so it works offline. */
+:root {
+  color-scheme: dark;
+  --bg: #0b1718;
+  --text: #ddd0b0;
+  --muted: #9aa595;
+  --brass: #c79a52;
+  --brass-dark: #6f5125;
+  --page: #d6c49b;
+  --ink: #2b1f12;
+  --ink-soft: #5c4a30;
+  --rust: #8a3b1f;
+  --moss: #46683f;
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .25 0 0 0 0 .17 0 0 0 0 .06 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  font: 18px/1.5 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
+}
+* { box-sizing: border-box; }
+h1, h2 { font-variant-numeric: lining-nums; }
+[hidden] { display: none !important; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(ellipse at 50% -10%, #1f3d3c 0%, var(--bg) 60%) fixed var(--bg);
+  color: var(--text);
+  -webkit-text-size-adjust: 100%;
+}
+main {
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: calc(env(safe-area-inset-top) + 1rem) 1rem calc(env(safe-area-inset-bottom) + 6rem);
+}
+main, main > div { display: flex; flex-direction: column; gap: 0.8rem; }
+header { text-align: center; }
+h1 { margin: 0.25rem 0 0; line-height: 1.2; font-size: 1.7rem; font-weight: 600; font-variant: small-caps; letter-spacing: 0.06em; color: var(--brass); text-shadow: 0 2px 3px #000; }
+header::after { content: '◆'; display: block; font-size: 0.6rem; color: var(--brass); background: linear-gradient(var(--brass-dark), var(--brass-dark)) center / 60% 1px no-repeat; text-shadow: 0 0 0.6rem var(--bg); }
+h2 { margin: 0 0 0.35rem; font-size: 1.1rem; font-variant: small-caps; letter-spacing: 0.04em; color: var(--brass); }
+p { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--brass); }
+.muted { color: var(--muted); font-size: 0.9rem; font-style: italic; }
+.error { color: #e8a08c; }
+.back { display: block; width: fit-content; padding: 0.5rem 0; text-align: left; text-decoration: none; }
+ul, ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.7rem; }
+:focus-visible { outline: 2px solid #e8c684; outline-offset: 2px; }
+
+/* Plates: dark metal with a brass rim. */
+button, .button {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--brass-dark);
+  border-radius: 6px;
+  background: linear-gradient(#1f3031, #142223);
+  box-shadow: inset 0 1px 0 #ffffff14, 0 2px 4px #0008;
+  color: var(--text);
+  font: inherit;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+button:active, .button:active { transform: translateY(1px); box-shadow: inset 0 2px 5px #000a; }
+.primary, .segmented button[aria-pressed='true'] {
+  background: linear-gradient(#e3bd74, #b78a43 55%, #9a7033);
+  border-color: #3d2c12;
+  box-shadow: inset 0 1px 0 #fff6, inset 0 -2px 3px #0003, 0 2px 4px #0008;
+  color: #241705;
+  font-weight: 600;
+}
+.secondary { border-color: var(--brass); }
+.quiet { background: transparent; box-shadow: none; color: var(--muted); }
+.confirm { display: flex; flex-direction: column; gap: 0.5rem; }
+
+/* Pages: parchment with browned edges. */
+.card, .hint.open, input[type='text'], input[type='search'], textarea {
+  border: 1px solid #8d7648;
+  border-radius: 3px;
+  background: var(--grain), var(--page);
+  color: var(--ink);
+}
+.card, .hint.open { box-shadow: inset 0 0 1.6rem #6b4a1c66, 0 3px 8px #0009; }
+.card { display: flex; flex-direction: column; gap: 0.25rem; padding: 0.9rem 1rem; text-decoration: none; }
+.card strong { font-size: 1.1rem; }
+.card > span { color: var(--ink-soft); font-size: 0.9rem; font-style: italic; }
+.card.stuck { border-left: 6px solid var(--rust); }
+.card.solved { border-left: 6px solid var(--moss); }
+.excerpt { white-space: pre-wrap; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.needs { margin-top: 0.5rem; }
+.hint.open h2, .hint.open a { color: var(--rust); }
+.hint.open p { white-space: pre-wrap; }
+
+.hint { padding: 0.9rem 1rem; }
+.hint.locked { border: 1px dashed var(--brass-dark); border-radius: 3px; background: #0006; }
+.hint.locked h2 { color: var(--muted); }
+.hint .blur { margin-bottom: 0.6rem; filter: blur(6px); user-select: none; -webkit-user-select: none; color: var(--muted); white-space: nowrap; overflow: hidden; }
+
+.segmented { display: flex; gap: 0.35rem; }
+.segmented button { padding: 0.5rem 0.25rem; font-size: 0.95rem; }
+
+.switch { display: flex; align-items: center; gap: 0.6rem; min-height: 48px; }
+.switch input { width: 1.3rem; height: 1.3rem; accent-color: var(--brass); }
+summary { min-height: 48px; padding: 0.7rem 0; color: var(--muted); }
+
+/* 16px or larger stops iPhone Safari zooming in on focus. */
+input[type='text'], input[type='search'], select, textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.6rem 0.8rem;
+  font: inherit;
+}
+::placeholder { color: var(--ink-soft); font-style: italic; }
+select { border: 1px solid var(--brass-dark); border-radius: 6px; background: #17282a; color: var(--text); }
+img { display: block; max-width: 100%; border-radius: 3px; }
+.sketch { display: block; width: 100%; aspect-ratio: 1; border: 3px solid var(--brass-dark); border-radius: 4px; touch-action: none; margin-bottom: 0.5rem; }
+
+.grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.4rem; }
+.grid .tile { display: flex; flex-direction: column; align-items: center; justify-content: center; min-width: 0; aspect-ratio: 3 / 4; padding: 0.2rem; font-size: 0.75rem; }
+.tile span { width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+#tabs {
+  position: fixed;
+  inset: auto 0 0;
+  display: flex;
+  justify-content: center;
+  padding-bottom: env(safe-area-inset-bottom);
+  border-top: 2px solid var(--brass-dark);
+  background: linear-gradient(#17282a, #0a1314);
+  box-shadow: 0 -4px 12px #0008;
+}
+#tabs a { flex: 1; max-width: 11rem; padding: 1rem 0; color: var(--muted); font-variant: small-caps; letter-spacing: 0.08em; text-align: center; text-decoration: none; }
+#tabs a[aria-current='page'] { color: #e8c684; font-weight: 600; }
+.update { position: fixed; left: 1rem; right: 1rem; width: auto; bottom: calc(env(safe-area-inset-bottom) + 4.5rem); border-color: var(--brass); }

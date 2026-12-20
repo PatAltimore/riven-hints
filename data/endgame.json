@@ -1,0 +1,41 @@
+{
+  "id": "endgame",
+  "name": "Endgame",
+  "order": 6,
+  "hiddenUntilReached": true,
+  "stops": [
+    {
+      "id": "endgame-1",
+      "title": "Sticking point 1",
+      "vagueTitle": "Sticking point 1",
+      "needsFirst": [],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Placeholder ready hint for “Sticking point 1”. Replace this in data/."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Placeholder where hint for “Sticking point 1”. Replace this in data/."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Placeholder notice hint for “Sticking point 1”. Replace this in data/."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Placeholder connect hint for “Sticking point 1”. Replace this in data/."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Placeholder answer hint for “Sticking point 1”. Replace this in data/."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "id": "temple",
+  "name": "Temple Island",
+  "order": 1,
+  "hiddenUntilReached": false,
+  "stops": [
+    {
+      "id": "temple-1",
+      "title": "The rotating room",
+      "vagueTitle": "A room that moves",
+      "needsFirst": [],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Placeholder ready hint for “The rotating room”. Replace this in data/."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Placeholder where hint for “The rotating room”. Replace this in data/."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Placeholder notice hint for “The rotating room”. Replace this in data/."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Placeholder connect hint for “The rotating room”. Replace this in data/."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Placeholder answer hint for “The rotating room”. Replace this in data/."
+        }
+      ]
+    },
+    {
+      "id": "temple-2",
+      "title": "The strange device near the cage",
+      "vagueTitle": "An odd machine",
+      "needsFirst": [],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Placeholder ready hint for “The strange device near the cage”. Replace this in data/."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Placeholder where hint for “The strange device near the cage”. Replace this in data/."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Placeholder notice hint for “The strange device near the cage”. Replace this in data/."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Placeholder connect hint for “The strange device near the cage”. Replace this in data/."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Placeholder answer hint for “The strange device near the cage”. Replace this in data/."
+        }
+      ]
+    },
+    {
+      "id": "temple-3",
+      "title": "Sticking point 3",
+      "vagueTitle": "Sticking point 3",
+      "needsFirst": [],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Placeholder ready hint for “Sticking point 3”. Replace this in data/."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Placeholder where hint for “Sticking point 3”. Replace this in data/."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Placeholder notice hint for “Sticking point 3”. Replace this in data/."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Placeholder connect hint for “Sticking point 3”. Replace this in data/."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Placeholder answer hint for “Sticking point 3”. Replace this in data/."
+        }
+      ]
+    },
+    {
+      "id": "temple-4",
+      "title": "Sticking point 4",
+      "vagueTitle": "Sticking point 4",
+      "needsFirst": [],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Placeholder ready hint for “Sticking point 4”. Replace this in data/."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Placeholder where hint for “Sticking point 4”. Replace this in data/."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Placeholder notice hint for “Sticking point 4”. Replace this in data/."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Placeholder connect hint for “Sticking point 4”. Replace this in data/."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Placeholder answer hint for “Sticking point 4”. Replace this in data/."
+        }
+      ]
+    },
+    {
+      "id": "temple-5",
+      "title": "Sticking point 5",
+      "vagueTitle": "Sticking point 5",
+      "needsFirst": [],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Placeholder ready hint for “Sticking point 5”. Replace this in data/."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Placeholder where hint for “Sticking point 5”. Replace this in data/."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Placeholder notice hint for “Sticking point 5”. Replace this in data/."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Placeholder connect hint for “Sticking point 5”. Replace this in data/."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Placeholder answer hint for “Sticking point 5”. Replace this in data/."
+        }
+      ]
+    },
+    {
+      "id": "temple-6",
+      "title": "Sticking point 6",
+      "vagueTitle": "Sticking point 6",
+      "needsFirst": [],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Placeholder ready hint for “Sticking point 6”. Replace this in data/."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Placeholder where hint for “Sticking point 6”. Replace this in data/."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Placeholder notice hint for “Sticking point 6”. Replace this in data/."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Placeholder connect hint for “Sticking point 6”. Replace this in data/."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Placeholder answer hint for “Sticking point 6”. Replace this in data/."
+        }
+      ]
+    },
+    {
+      "id": "temple-7",
+      "title": "Sticking point 7",
+      "vagueTitle": "Sticking point 7",
+      "needsFirst": [],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Placeholder ready hint for “Sticking point 7”. Replace this in data/."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Placeholder where hint for “Sticking point 7”. Replace this in data/."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Placeholder notice hint for “Sticking point 7”. Replace this in data/."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Placeholder connect hint for “Sticking point 7”. Replace this in data/."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Placeholder answer hint for “Sticking point 7”. Replace this in data/."
+        }
+      ]
+    },
+    {
+      "id": "temple-8",
+      "title": "Sticking point 8",
+      "vagueTitle": "Sticking point 8",
+      "needsFirst": [],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Placeholder ready hint for “Sticking point 8”. Replace this in data/."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Placeholder where hint for “Sticking point 8”. Replace this in data/."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Placeholder notice hint for “Sticking point 8”. Replace this in data/."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Placeholder connect hint for “Sticking point 8”. Replace this in data/."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Placeholder answer hint for “Sticking point 8”. Replace this in data/."
+        }
+      ]
+    }
+  ]
+}

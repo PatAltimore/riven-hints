@@ -1,0 +1,305 @@
+{
+  "id": "jungle",
+  "name": "Jungle Island",
+  "order": 2,
+  "hiddenUntilReached": true,
+  "stops": [
+    {
+      "id": "jungle-1",
+      "title": "Sticking point 1",
+      "vagueTitle": "Sticking point 1",
+      "needsFirst": [],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Placeholder ready hint for “Sticking point 1”. Replace this in data/."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Placeholder where hint for “Sticking point 1”. Replace this in data/."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Placeholder notice hint for “Sticking point 1”. Replace this in data/."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Placeholder connect hint for “Sticking point 1”. Replace this in data/."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Placeholder answer hint for “Sticking point 1”. Replace this in data/."
+        }
+      ]
+    },
+    {
+      "id": "jungle-2",
+      "title": "Sticking point 2",
+      "vagueTitle": "Sticking point 2",
+      "needsFirst": [],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Placeholder ready hint for “Sticking point 2”. Replace this in data/."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Placeholder where hint for “Sticking point 2”. Replace this in data/."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Placeholder notice hint for “Sticking point 2”. Replace this in data/."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Placeholder connect hint for “Sticking point 2”. Replace this in data/."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Placeholder answer hint for “Sticking point 2”. Replace this in data/."
+        }
+      ]
+    },
+    {
+      "id": "jungle-3",
+      "title": "Sticking point 3",
+      "vagueTitle": "Sticking point 3",
+      "needsFirst": [],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Placeholder ready hint for “Sticking point 3”. Replace this in data/."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Placeholder where hint for “Sticking point 3”. Replace this in data/."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Placeholder notice hint for “Sticking point 3”. Replace this in data/."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Placeholder connect hint for “Sticking point 3”. Replace this in data/."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Placeholder answer hint for “Sticking point 3”. Replace this in data/."
+        }
+      ]
+    },
+    {
+      "id": "jungle-4",
+      "title": "Sticking point 4",
+      "vagueTitle": "Sticking point 4",
+      "needsFirst": [],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Placeholder ready hint for “Sticking point 4”. Replace this in data/."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Placeholder where hint for “Sticking point 4”. Replace this in data/."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Placeholder notice hint for “Sticking point 4”. Replace this in data/."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Placeholder connect hint for “Sticking point 4”. Replace this in data/."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Placeholder answer hint for “Sticking point 4”. Replace this in data/."
+        }
+      ]
+    },
+    {
+      "id": "jungle-5",
+      "title": "Sticking point 5",
+      "vagueTitle": "Sticking point 5",
+      "needsFirst": [],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Placeholder ready hint for “Sticking point 5”. Replace this in data/."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Placeholder where hint for “Sticking point 5”. Replace this in data/."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Placeholder notice hint for “Sticking point 5”. Replace this in data/."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Placeholder connect hint for “Sticking point 5”. Replace this in data/."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Placeholder answer hint for “Sticking point 5”. Replace this in data/."
+        }
+      ]
+    },
+    {
+      "id": "jungle-6",
+      "title": "Sticking point 6",
+      "vagueTitle": "Sticking point 6",
+      "needsFirst": [],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Placeholder ready hint for “Sticking point 6”. Replace this in data/."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Placeholder where hint for “Sticking point 6”. Replace this in data/."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Placeholder notice hint for “Sticking point 6”. Replace this in data/."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Placeholder connect hint for “Sticking point 6”. Replace this in data/."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Placeholder answer hint for “Sticking point 6”. Replace this in data/."
+        }
+      ]
+    },
+    {
+      "id": "jungle-7",
+      "title": "Sticking point 7",
+      "vagueTitle": "Sticking point 7",
+      "needsFirst": [],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Placeholder ready hint for “Sticking point 7”. Replace this in data/."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Placeholder where hint for “Sticking point 7”. Replace this in data/."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Placeholder notice hint for “Sticking point 7”. Replace this in data/."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Placeholder connect hint for “Sticking point 7”. Replace this in data/."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Placeholder answer hint for “Sticking point 7”. Replace this in data/."
+        }
+      ]
+    },
+    {
+      "id": "jungle-8",
+      "title": "Sticking point 8",
+      "vagueTitle": "Sticking point 8",
+      "needsFirst": [],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Placeholder ready hint for “Sticking point 8”. Replace this in data/."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Placeholder where hint for “Sticking point 8”. Replace this in data/."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Placeholder notice hint for “Sticking point 8”. Replace this in data/."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Placeholder connect hint for “Sticking point 8”. Replace this in data/."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Placeholder answer hint for “Sticking point 8”. Replace this in data/."
+        }
+      ]
+    },
+    {
+      "id": "jungle-9",
+      "title": "Sticking point 9",
+      "vagueTitle": "Sticking point 9",
+      "needsFirst": [],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Placeholder ready hint for “Sticking point 9”. Replace this in data/."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Placeholder where hint for “Sticking point 9”. Replace this in data/."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Placeholder notice hint for “Sticking point 9”. Replace this in data/."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Placeholder connect hint for “Sticking point 9”. Replace this in data/."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Placeholder answer hint for “Sticking point 9”. Replace this in data/."
+        }
+      ]
+    }
+  ]
+}

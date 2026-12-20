@@ -1,0 +1,107 @@
+{
+  "id": "boiler",
+  "name": "Boiler Island",
+  "order": 3,
+  "hiddenUntilReached": true,
+  "stops": [
+    {
+      "id": "boiler-1",
+      "title": "Sticking point 1",
+      "vagueTitle": "Sticking point 1",
+      "needsFirst": [],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Placeholder ready hint for “Sticking point 1”. Replace this in data/."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Placeholder where hint for “Sticking point 1”. Replace this in data/."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Placeholder notice hint for “Sticking point 1”. Replace this in data/."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Placeholder connect hint for “Sticking point 1”. Replace this in data/."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Placeholder answer hint for “Sticking point 1”. Replace this in data/."
+        }
+      ]
+    },
+    {
+      "id": "boiler-2",
+      "title": "Sticking point 2",
+      "vagueTitle": "Sticking point 2",
+      "needsFirst": [],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Placeholder ready hint for “Sticking point 2”. Replace this in data/."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Placeholder where hint for “Sticking point 2”. Replace this in data/."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Placeholder notice hint for “Sticking point 2”. Replace this in data/."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Placeholder connect hint for “Sticking point 2”. Replace this in data/."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Placeholder answer hint for “Sticking point 2”. Replace this in data/."
+        }
+      ]
+    },
+    {
+      "id": "boiler-3",
+      "title": "Sticking point 3",
+      "vagueTitle": "Sticking point 3",
+      "needsFirst": [],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Placeholder ready hint for “Sticking point 3”. Replace this in data/."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Placeholder where hint for “Sticking point 3”. Replace this in data/."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Placeholder notice hint for “Sticking point 3”. Replace this in data/."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Placeholder connect hint for “Sticking point 3”. Replace this in data/."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Placeholder answer hint for “Sticking point 3”. Replace this in data/."
+        }
+      ]
+    }
+  ]
+}
