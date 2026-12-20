@@ -6,133 +6,174 @@
   "stops": [
     {
       "id": "survey-1",
-      "title": "Sticking point 1",
-      "vagueTitle": "Sticking point 1",
+      "title": "Arriving at the station",
+      "vagueTitle": "Getting around",
       "needsFirst": [],
       "hints": [
         {
           "level": 1,
           "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 1”. Replace this in data/."
+          "text": "Yes. This is only about finding your way up."
         },
         {
           "level": 2,
           "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 1”. Replace this in data/."
+          "text": "Turn your vehicle around and check both of its sides. Then follow the path on the lower level."
         },
         {
           "level": 3,
           "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 1”. Replace this in data/."
+          "text": "Which way the vehicle faces decides which side you can get out on."
         },
         {
           "level": 4,
           "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 1”. Replace this in data/."
+          "text": "Once you are through the door on the far side, look for a lift that takes you higher."
         },
         {
           "level": 5,
           "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 1”. Replace this in data/."
+          "text": "Turn the vehicle around without setting off again, get out on the other side and go through the door. Follow the path to the lift, then press its button or lever to go up."
         }
       ]
     },
     {
       "id": "survey-2",
-      "title": "Sticking point 2",
-      "vagueTitle": "Sticking point 2",
-      "needsFirst": [],
+      "title": "The great map table",
+      "vagueTitle": "A table with buttons",
+      "needsFirst": [
+        "survey-1"
+      ],
       "hints": [
         {
           "level": 1,
           "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 2”. Replace this in data/."
+          "text": "Yes. Have your notebook ready: what you record here is needed on another island."
         },
         {
           "level": 2,
           "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 2”. Replace this in data/."
+          "text": "Try the buttons at the table, then turn around and walk to the other building."
         },
         {
           "level": 3,
           "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 2”. Replace this in data/."
+          "text": "Each button picks an island, and the second table shows that island in more detail. Look for the marks that stand for fire marble domes."
         },
         {
           "level": 4,
           "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 2”. Replace this in data/."
+          "text": "For each island you want the exact position of its dome: which large square, and which spot inside it. Draw it rather than trusting your memory."
         },
         {
           "level": 5,
           "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 2”. Replace this in data/."
+          "text": "Press an island’s button, walk to the detail building and press the lit square to see it up close. Turn the view with the handle and find the dome. Note the large square and the exact spot inside it, counting rows and columns from the same corner every time. Repeat for all five islands."
         }
       ]
     },
     {
       "id": "survey-3",
-      "title": "Sticking point 3",
-      "vagueTitle": "Sticking point 3",
-      "needsFirst": [],
+      "title": "The dome down the side path",
+      "vagueTitle": "Something spinning",
+      "needsFirst": [
+        "survey-1"
+      ],
       "hints": [
         {
           "level": 1,
           "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 3”. Replace this in data/."
+          "text": "Yes."
         },
         {
           "level": 2,
           "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 3”. Replace this in data/."
+          "text": "Take the other branch of the path, and look for a small viewing device near the dome."
         },
         {
           "level": 3,
           "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 3”. Replace this in data/."
+          "text": "While the dome spins you can glimpse a yellow symbol. Each island’s dome has its own."
         },
         {
           "level": 4,
           "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 3”. Replace this in data/."
+          "text": "You don’t need to open the dome yet. You only need to know its symbol."
         },
         {
           "level": 5,
           "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 3”. Replace this in data/."
+          "text": "Go to the device and press the button on top until the dome stops on its yellow symbol. Sketch that symbol and label it with the island. Do the same with the domes on other islands."
         }
       ]
     },
     {
       "id": "survey-4",
-      "title": "Sticking point 4",
-      "vagueTitle": "Sticking point 4",
-      "needsFirst": [],
+      "title": "The chamber beneath the water",
+      "vagueTitle": "Down below",
+      "needsFirst": [
+        "survey-1"
+      ],
       "hints": [
         {
           "level": 1,
           "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 4”. Replace this in data/."
+          "text": "Yes, though it helps to have seen some of the dome symbols first."
         },
         {
           "level": 2,
           "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 4”. Replace this in data/."
+          "text": "Find the viewing chamber over the water and try both of its levers, then the buttons."
         },
         {
           "level": 3,
           "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 4”. Replace this in data/."
+          "text": "One lever shows shapes belonging to the domes. One of the buttons lights things up, and colour matters."
         },
         {
           "level": 4,
           "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 4”. Replace this in data/."
+          "text": "This is where a dome’s symbol is tied to a colour. Record which goes with which."
         },
         {
           "level": 5,
           "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 4”. Replace this in data/."
+          "text": "Pull the right lever to see the dome shapes and press the red-outlined button for light. One guide gives these pairs: upright eye with a dot, blue; circle with a dot, green; flat eye with a dot, yellow; circle with a flat line, orange; upright slit eye, red. That list has no purple and comes from one source, so trust what you see. The left lever lowers a viewer: note what you see in it."
+        }
+      ]
+    },
+    {
+      "id": "survey-5",
+      "title": "The throne",
+      "vagueTitle": "A high seat",
+      "needsFirst": [
+        "survey-1"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Yes, whenever you find it."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Sit down and try the controls on the throne, then look closely at anything that has moved into view."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "A wheel carries symbols that are worth copying."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "They help you read colours in the island’s own writing, which supports what you learn under the water."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Sit, press the button on the right to rise, then lower the right lever and study the wheel. Copy its symbols into your notebook. Guides disagree on whether the throne is high up or down below, so search both."
         }
       ]
     }
