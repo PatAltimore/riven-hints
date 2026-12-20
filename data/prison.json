@@ -6,100 +6,174 @@
   "stops": [
     {
       "id": "prison-1",
-      "title": "Sticking point 1",
-      "vagueTitle": "Sticking point 1",
+      "title": "The cage in the unfamiliar study",
+      "vagueTitle": "Somewhere enclosed",
       "needsFirst": [],
       "hints": [
         {
           "level": 1,
           "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 1”. Replace this in data/."
+          "text": "Save your game before you link here. Some choices in this place can end it."
         },
         {
           "level": 2,
           "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 1”. Replace this in data/."
+          "text": "Turn all the way round inside the enclosure and look for something to press."
         },
         {
           "level": 3,
           "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 1”. Replace this in data/."
+          "text": "Pressing it brings someone. Listen, and watch which books are offered to you."
         },
         {
           "level": 4,
           "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 1”. Replace this in data/."
+          "text": "This visit is mostly for listening. You will leave by a linking book and come back later."
         },
         {
           "level": 5,
           "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 1”. Replace this in data/."
+          "text": "Press the button behind you and hear Gehn out. Then use the linking book that leads back to Jungle Island (guides describe it as the one with the most blocks, or with a picture you recognise)."
         }
       ]
     },
     {
       "id": "prison-2",
-      "title": "Sticking point 2",
-      "vagueTitle": "Sticking point 2",
-      "needsFirst": [],
+      "title": "The second conversation",
+      "vagueTitle": "A conversation",
+      "needsFirst": [
+        "prison-1"
+      ],
       "hints": [
         {
           "level": 1,
           "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 2”. Replace this in data/."
+          "text": "Only if you have your own trap book back, from your visit to the unfamiliar cell on Jungle Island. Save first."
         },
         {
           "level": 2,
           "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 2”. Replace this in data/."
+          "text": "Return to the study and call him as before. Think about what your book does."
         },
         {
           "level": 3,
           "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 2”. Replace this in data/."
+          "text": "A trap book holds only one person. Someone else going in lets the first one out."
         },
         {
           "level": 4,
           "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 2”. Replace this in data/."
+          "text": "He will not go first. If you are the one who goes in and he follows, you come out and he stays."
         },
         {
           "level": 5,
           "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 2”. Replace this in data/."
+          "text": "When he holds your book out and asks you to go first, accept and click it. Do not keep refusing: guides list that as a way to a bad ending. Once he is trapped, do not touch the trap book again."
         }
       ]
     },
     {
       "id": "prison-3",
-      "title": "Sticking point 3",
-      "vagueTitle": "Sticking point 3",
-      "needsFirst": [],
+      "title": "The room below the study",
+      "vagueTitle": "A quiet room",
+      "needsFirst": [
+        "prison-2"
+      ],
       "hints": [
         {
           "level": 1,
           "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 3”. Replace this in data/."
+          "text": "Yes, once you are free to move around the study. Do not leave for Prison Island without doing this."
         },
         {
           "level": 2,
           "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 3”. Replace this in data/."
+          "text": "Open the way out of the cage, find the opening in the floor and explore the room below."
         },
         {
           "level": 3,
           "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 3”. Replace this in data/."
+          "text": "Something small and silver beside the bed or on the dresser makes a noise. His diary is worth reading too."
         },
         {
           "level": 4,
           "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 3”. Replace this in data/."
+          "text": "The noise is a key. You will need to repeat it exactly somewhere else."
         },
         {
           "level": 5,
           "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 3”. Replace this in data/."
+          "text": "Use the switch on the wall, and the lever by the window if the cage is still in the way. Go down, play the silver device and write down every sound in order. It can differ from game to game. Guides disagree on whether it is one sound or five, so record exactly what you hear. Then come back up."
+        }
+      ]
+    },
+    {
+      "id": "prison-4",
+      "title": "The locked cell on Prison Island",
+      "vagueTitle": "A door",
+      "needsFirst": [
+        "prison-3"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Only after you have heard and noted the sound from the silver device. If you have not, go back or load a save."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Take the right linking book from the study. On Prison Island, follow the path to its end."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "The controls make noises of their own. Compare them with your note."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "You are playing the sound back."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "From the study, use the book for Prison Island (the one with a single block). If the dome is shut, look for a button on the floor beside the book. At the door, press the three keys so they repeat what you heard, then pull the lever. Stay and listen to what Catherine tells you."
+        }
+      ]
+    },
+    {
+      "id": "prison-5",
+      "title": "The way back",
+      "vagueTitle": "Going home",
+      "needsFirst": [
+        "prison-4"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Yes, once Catherine has gone. Save again before you go further."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Return to the dome you arrived in."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "You go back the way you came: through the study, then on to an island you know."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "What remains is on Temple Island. Do not try it until Gehn is trapped and Catherine is free."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Go back to the dome and link to the study, using the same kind of slider code as before if it asks. Take the book that leads to Temple Island (guides show it with a square that has a smaller square in one corner). Then see “The strange device near the cage” under Temple Island."
         }
       ]
     }
