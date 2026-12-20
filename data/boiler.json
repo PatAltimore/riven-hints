@@ -6,100 +6,139 @@
   "stops": [
     {
       "id": "boiler-1",
-      "title": "Sticking point 1",
-      "vagueTitle": "Sticking point 1",
+      "title": "The boiler by the lake",
+      "vagueTitle": "A great machine",
       "needsFirst": [],
       "hints": [
         {
           "level": 1,
           "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 1”. Replace this in data/."
+          "text": "Yes. Everything you need is on this island."
         },
         {
           "level": 2,
           "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 1”. Replace this in data/."
+          "text": "There are controls on the walkway, and a valve out in the middle of the lake that you can climb to."
         },
         {
           "level": 3,
           "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 1”. Replace this in data/."
+          "text": "The machine can be heated or not, filled or emptied, and has a grate inside that moves. Its door will not open in just any state."
         },
         {
           "level": 4,
           "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 1”. Replace this in data/."
+          "text": "You want to get inside. Think about what would make that safe: no fire, no water, and nothing in your way."
         },
         {
           "level": 5,
           "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 1”. Replace this in data/."
+          "text": "Set the lake valve to its middle position, in line with the middle pipe. At the boiler, turn off the heat, send power to the water control, turn the wheel to empty the tank, and switch the grate so it is out of your way. Guides order these differently, so if the door stays shut, check the heat, water and grate one at a time. Then go in, down the drain and along the pipe."
         }
       ]
     },
     {
       "id": "boiler-2",
-      "title": "Sticking point 2",
-      "vagueTitle": "Sticking point 2",
-      "needsFirst": [],
+      "title": "The double doors",
+      "vagueTitle": "A doorway",
+      "needsFirst": [
+        "boiler-1"
+      ],
       "hints": [
         {
           "level": 1,
           "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 2”. Replace this in data/."
+          "text": "Yes, once you are through the pipe."
         },
         {
           "level": 2,
           "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 2”. Replace this in data/."
+          "text": "Follow the path to the big doors and go through. Then look back."
         },
         {
           "level": 3,
           "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 2”. Replace this in data/."
+          "text": "The doors themselves are hiding something when they stand open."
         },
         {
           "level": 4,
           "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 2”. Replace this in data/."
+          "text": "What is behind an open door can only be seen when it is shut."
         },
         {
           "level": 5,
           "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 2”. Replace this in data/."
+          "text": "Go through the double doors, turn around and close them behind you. Side passages appear; try each. A small trap for a little creature is nearby: it lets you hear its call, which may help with a puzzle elsewhere."
         }
       ]
     },
     {
       "id": "boiler-3",
-      "title": "Sticking point 3",
-      "vagueTitle": "Sticking point 3",
-      "needsFirst": [],
+      "title": "The locked laboratory",
+      "vagueTitle": "A closed building",
+      "needsFirst": [
+        "boiler-2"
+      ],
       "hints": [
         {
           "level": 1,
           "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 3”. Replace this in data/."
+          "text": "Yes."
         },
         {
           "level": 2,
           "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 3”. Replace this in data/."
+          "text": "Look around the outside for a way in other than the door. Follow the pipes, ducts and wires."
         },
         {
           "level": 3,
           "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 3”. Replace this in data/."
+          "text": "There is a large duct with moving air, and something along the walkway controls it."
         },
         {
           "level": 4,
           "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 3”. Replace this in data/."
+          "text": "The duct is a way in, but not while the fan is turning."
         },
         {
           "level": 5,
           "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 3”. Replace this in data/."
+          "text": "Find the lever or switch by the walkway that stops the fan. Climb into the duct and crawl through to the laboratory. Once inside, unlock the doors so you can return the easy way."
+        }
+      ]
+    },
+    {
+      "id": "boiler-4",
+      "title": "The notes in the laboratory",
+      "vagueTitle": "Someone’s writing",
+      "needsFirst": [
+        "boiler-3"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Yes. You will not use what you find until later, so record it carefully."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Look for a book lying in the laboratory and leaf through it."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "Among the pages is a row of five D’ni numbers. It is different in every game."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "It is a code for the spinning domes. The schoolroom on Jungle Island teaches you to read the numbers."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Read the red book, find the five numbers and copy the symbols exactly into your notebook. Work out their values from the schoolroom game; the sliders on a spinning dome run from 1 to 25. Guides disagree about which pages to look at and how many symbols are shown, so go through the whole book."
         }
       ]
     }

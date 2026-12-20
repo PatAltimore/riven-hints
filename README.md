@@ -21,7 +21,7 @@ Add to Home Screen first and use the app from there: Safari and the Home Screen 
 
 ## Write hints
 
-Each island is one file in `data/`. Temple and Jungle Islands are drafted from online guides; check them against your game.
+Each island is one file in `data/`. Temple, Jungle and Boiler Islands are drafted from online guides; check them against your game.
 The other islands still say "Placeholder". For each sticking point, set
 `title` (where you are, not what to do), `vagueTitle` (shown on later islands until opened), `needsFirst`
 (ids of stops to solve first) and the hint texts. Keep `id` values unchanged once you have progress saved.

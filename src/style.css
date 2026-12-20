@@ -129,3 +129,33 @@ img { display: block; max-width: 100%; border-radius: 3px; }
 #tabs a { flex: 1; max-width: 11rem; padding: 1rem 0; color: var(--muted); font-variant: small-caps; letter-spacing: 0.08em; text-align: center; text-decoration: none; }
 #tabs a[aria-current='page'] { color: #e8c684; font-weight: 600; }
 .update { position: fixed; left: 1rem; right: 1rem; width: auto; bottom: calc(env(safe-area-inset-bottom) + 4.5rem); border-color: var(--brass); }
+
+/* The island on the horizon, under a pale moon. Original shapes drawn here, so nothing to download. */
+body { isolation: isolate; }
+body::before, body::after { content: ''; position: fixed; pointer-events: none; z-index: -1; }
+body::before {
+  inset: 0;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 200' preserveAspectRatio='xMidYMax slice'%3E%3Cpath fill='%2317302f' d='M0 160 30 140 52 146 78 112 92 118 104 150 150 158 172 134 190 140 214 168H0Z'/%3E%3Cpath fill='%23060f10' d='M118 172 160 140 182 146 204 108 212 62 217 46 222 62 228 104 246 96 258 78 274 74 290 80 300 100 326 128 348 122 372 150 400 158V200H0V178L40 168 76 174Z'/%3E%3Cpath fill='%23060f10' d='M255 78Q274 52 293 80ZM272 46h4v16h-4z'/%3E%3Ccircle cx='217' cy='56' r='2' fill='%23ffd98a'/%3E%3Ccircle cx='274' cy='72' r='1.6' fill='%23ffd98a'/%3E%3Cpath stroke='%232c4a47' fill='none' d='M20 186h60M130 192h90M280 184h70M330 195h50M60 196h40'/%3E%3C/svg%3E") center bottom 3.4rem / max(100%, 30rem) 15rem no-repeat,
+    radial-gradient(circle at 93% calc(env(safe-area-inset-top) + 1.6rem), #e9e2c4 0 0.6rem, #cfd8c633 0.7rem, #9fbfae14 2.5rem, transparent 5rem),
+    radial-gradient(1px 1px at 12% 14%, #cfd8c6aa 50%, transparent),
+    radial-gradient(1px 1px at 34% 6%, #cfd8c688 50%, transparent),
+    radial-gradient(1.5px 1.5px at 63% 19%, #cfd8c677 50%, transparent),
+    radial-gradient(1px 1px at 8% 38%, #cfd8c666 50%, transparent),
+    radial-gradient(1px 1px at 93% 31%, #cfd8c688 50%, transparent),
+    radial-gradient(1px 1px at 48% 27%, #cfd8c655 50%, transparent);
+}
+/* Mist: only transform moves, which is cheap on a phone battery. */
+body::after {
+  left: -50%;
+  right: -50%;
+  bottom: 2rem;
+  height: 14rem;
+  background:
+    radial-gradient(ellipse 22% 24% at 22% 70%, #8fb3a82e, transparent 100%),
+    radial-gradient(ellipse 28% 18% at 55% 82%, #8fb3a833, transparent 100%),
+    radial-gradient(ellipse 20% 26% at 80% 62%, #8fb3a826, transparent 100%);
+  animation: drift 40s ease-in-out infinite alternate;
+}
+@keyframes drift { from { transform: translateX(-12%); } to { transform: translateX(12%); } }
+@media (prefers-reduced-motion: reduce) { body::after { animation: none; } }
