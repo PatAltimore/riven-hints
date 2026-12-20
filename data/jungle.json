@@ -6,298 +6,344 @@
   "stops": [
     {
       "id": "jungle-1",
-      "title": "Sticking point 1",
-      "vagueTitle": "Sticking point 1",
+      "title": "The wooden eyes",
+      "vagueTitle": "Something watching",
       "needsFirst": [],
       "hints": [
         {
           "level": 1,
           "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 1”. Replace this in data/."
+          "text": "Yes, start collecting as you explore. You won’t use what you learn until much later, so write it all down."
         },
         {
           "level": 2,
           "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 1”. Replace this in data/."
+          "text": "Look for small carved eyes or balls tucked into rocks and around the water. There are several, spread across the island."
         },
         {
           "level": 3,
           "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 1”. Replace this in data/."
+          "text": "Each one does two things when you click it: it shows a shape and you hear a sound. One may be silent. Look at the shape as well as the eye itself."
         },
         {
           "level": 4,
           "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 1”. Replace this in data/."
+          "text": "Each belongs to an animal and carries a number. You need to know which animal, and which number. Sketch each one in your notebook."
         },
         {
           "level": 5,
           "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 1”. Replace this in data/."
+          "text": "Click every eye you find. Match its sound and shape to a creature you have seen or heard in the wild, and note the symbol on it. There are five creatures: a fish, a beetle, a frog, a sunner (the seal-like animal) and a wahrk (the whale-like one)."
         }
       ]
     },
     {
       "id": "jungle-2",
-      "title": "Sticking point 2",
-      "vagueTitle": "Sticking point 2",
+      "title": "The big fish idol",
+      "vagueTitle": "A carved creature",
       "needsFirst": [],
       "hints": [
         {
           "level": 1,
           "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 2”. Replace this in data/."
+          "text": "Yes."
         },
         {
           "level": 2,
           "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 2”. Replace this in data/."
+          "text": "Search around the idol and the paths near it for something to press."
         },
         {
           "level": 3,
           "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 2”. Replace this in data/."
+          "text": "The idol’s mouth opens. The control for it may not be on the idol itself: look for a small button, a light or the top of a post."
         },
         {
           "level": 4,
           "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 2”. Replace this in data/."
+          "text": "What is inside the mouth takes you up to another level of the island."
         },
         {
           "level": 5,
           "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 2”. Replace this in data/."
+          "text": "Guides disagree on the control: try the button by the light near the shrine, the top of the left post by the idol, and any button in the floor nearby. When the mouth opens, step into the lift."
         }
       ]
     },
     {
       "id": "jungle-3",
-      "title": "Sticking point 3",
-      "vagueTitle": "Sticking point 3",
+      "title": "The room with the high seat",
+      "vagueTitle": "A place to sit",
       "needsFirst": [],
       "hints": [
         {
           "level": 1,
           "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 3”. Replace this in data/."
+          "text": "Yes. What you do here matters later, so don’t skip it."
         },
         {
           "level": 2,
           "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 3”. Replace this in data/."
+          "text": "Sit down and try the controls on both sides."
         },
         {
           "level": 3,
           "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 3”. Replace this in data/."
+          "text": "One control moves you to a view. The other changes something underneath that view."
         },
         {
           "level": 4,
           "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 3”. Replace this in data/."
+          "text": "You are closing off a way that needs to be shut for later."
         },
         {
           "level": 5,
           "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 3”. Replace this in data/."
+          "text": "Sit, then use the left lever to rise. Use the right lever to close the opening at the bottom of the cage, then the left lever again to come back down."
         }
       ]
     },
     {
       "id": "jungle-4",
-      "title": "Sticking point 4",
-      "vagueTitle": "Sticking point 4",
+      "title": "The hanging vessel in the village",
+      "vagueTitle": "Something out of reach",
       "needsFirst": [],
       "hints": [
         {
           "level": 1,
           "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 4”. Replace this in data/."
+          "text": "Yes, once you can get around the village."
         },
         {
           "level": 2,
           "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 4”. Replace this in data/."
+          "text": "Look for a lever near the vessel or near the cooking spot in the village, then look for another way to approach."
         },
         {
           "level": 3,
           "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 4”. Replace this in data/."
+          "text": "The vessel can be lowered, but the lever and the way to get aboard are in different places."
         },
         {
           "level": 4,
           "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 4”. Replace this in data/."
+          "text": "Lower it first, then find the path that brings you to where it now rests."
         },
         {
           "level": 5,
           "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 4”. Replace this in data/."
+          "text": "Pull the lever on the left that lowers the vessel (guides place it by the vessel or by the fish-smoking oven). Then go round, down through the dried-out pool side, and climb aboard."
         }
       ]
     },
     {
       "id": "jungle-5",
-      "title": "Sticking point 5",
-      "vagueTitle": "Sticking point 5",
-      "needsFirst": [],
+      "title": "Aboard the submarine",
+      "vagueTitle": "Finding your way around",
+      "needsFirst": [
+        "jungle-4"
+      ],
       "hints": [
         {
           "level": 1,
           "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 5”. Replace this in data/."
+          "text": "Yes, once you are aboard."
         },
         {
           "level": 2,
           "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 5”. Replace this in data/."
+          "text": "Try each control and watch what moves. Get out at places where you can stop."
         },
         {
           "level": 3,
           "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 5”. Replace this in data/."
+          "text": "One control moves you, one turns you around and one chooses a branch at a fork. Some stops have a room with switches."
         },
         {
           "level": 4,
           "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 5”. Replace this in data/."
+          "text": "At one station, switches control ladders around the island. They open routes you will want."
         },
         {
           "level": 5,
           "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 5”. Replace this in data/."
+          "text": "The right lever moves you forward, the curved lever turns you around and the side-to-side lever picks the branch. Find the station with five switches and set all five up. Some may be up already. Visit the schoolroom as well before you take the gallows ride."
         }
       ]
     },
     {
       "id": "jungle-6",
-      "title": "Sticking point 6",
-      "vagueTitle": "Sticking point 6",
+      "title": "The schoolroom game",
+      "vagueTitle": "A children’s game",
       "needsFirst": [],
       "hints": [
         {
           "level": 1,
           "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 6”. Replace this in data/."
+          "text": "Yes. This one teaches you something you will use again and again."
         },
         {
           "level": 2,
           "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 6”. Replace this in data/."
+          "text": "Find the toy with two little figures hanging over a creature, and play it."
         },
         {
           "level": 3,
           "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 6”. Replace this in data/."
+          "text": "Press it and count. The number of steps a figure drops goes with the symbol that appears."
         },
         {
           "level": 4,
           "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 6”. Replace this in data/."
+          "text": "This is how numbers are written here. Work out what each symbol means, and fill in your symbol sheet."
         },
         {
           "level": 5,
           "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 6”. Replace this in data/."
+          "text": "Play repeatedly. Each time, note the symbol shown and count the clicks the figure moves. Learn 1 to 10, then look for the pattern: the symbols for larger numbers are built by combining and turning the smaller ones."
         }
       ]
     },
     {
       "id": "jungle-7",
-      "title": "Sticking point 7",
-      "vagueTitle": "Sticking point 7",
-      "needsFirst": [],
+      "title": "The wooden gallows",
+      "vagueTitle": "A grim structure",
+      "needsFirst": [
+        "jungle-5",
+        "jungle-6"
+      ],
       "hints": [
         {
           "level": 1,
           "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 7”. Replace this in data/."
+          "text": "See the schoolroom first: the ride from here may not be one you can simply reverse."
         },
         {
           "level": 2,
           "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 7”. Replace this in data/."
+          "text": "Look in the middle of the gallows, and look up."
         },
         {
           "level": 3,
           "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 7”. Replace this in data/."
+          "text": "There is a handle or bar that brings something down to you."
         },
         {
           "level": 4,
           "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 7”. Replace this in data/."
+          "text": "It is a way of being lifted somewhere you can’t walk to."
         },
         {
           "level": 5,
           "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 7”. Replace this in data/."
+          "text": "Pull the triangular handle, then get on the seat or bar that comes down and ride up. If you can’t reach the right floor, take the lift by the carved wahrk and press the small button beside it."
         }
       ]
     },
     {
       "id": "jungle-8",
-      "title": "Sticking point 8",
-      "vagueTitle": "Sticking point 8",
-      "needsFirst": [],
+      "title": "Below the prison cell",
+      "vagueTitle": "A locked-in place",
+      "needsFirst": [
+        "jungle-7"
+      ],
       "hints": [
         {
           "level": 1,
           "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 8”. Replace this in data/."
+          "text": "Yes, once you have made it up to the cell."
         },
         {
           "level": 2,
           "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 8”. Replace this in data/."
+          "text": "After you have met the person held here, search the floor of the cell. Then keep going into whatever opens."
         },
         {
           "level": 3,
           "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 8”. Replace this in data/."
+          "text": "There is a drain with something hidden in it. Beyond, it is dark for a reason."
         },
         {
           "level": 4,
           "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 8”. Replace this in data/."
+          "text": "The drain opens a hidden way. In the tunnel, lighting your path reveals something in the wall."
         },
         {
           "level": 5,
           "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 8”. Replace this in data/."
+          "text": "Open the cell door with the crank. Open the drain cover, reach into the water and work the hidden latch or ring to open a secret passage. In the tunnel, switch on the first light, then walk along switching on each light in turn until a door shows in the wall."
         }
       ]
     },
     {
       "id": "jungle-9",
-      "title": "Sticking point 9",
-      "vagueTitle": "Sticking point 9",
-      "needsFirst": [],
+      "title": "The room of stones",
+      "vagueTitle": "A silent room",
+      "needsFirst": [
+        "jungle-1",
+        "jungle-6",
+        "jungle-8"
+      ],
       "hints": [
         {
           "level": 1,
           "kind": "ready",
-          "text": "Placeholder ready hint for “Sticking point 9”. Replace this in data/."
+          "text": "Only once you know all five creatures and their numbers. Check the wooden eyes and the schoolroom."
         },
         {
           "level": 2,
           "kind": "where",
-          "text": "Placeholder where hint for “Sticking point 9”. Replace this in data/."
+          "text": "The answer is not in this room. Look at your notes."
         },
         {
           "level": 3,
           "kind": "notice",
-          "text": "Placeholder notice hint for “Sticking point 9”. Replace this in data/."
+          "text": "Many stones carry animal shapes, but only five matter. They are the five creatures from the eyes."
         },
         {
           "level": 4,
           "kind": "connect",
-          "text": "Placeholder connect hint for “Sticking point 9”. Replace this in data/."
+          "text": "Each creature has a number. The numbers give you the order."
         },
         {
           "level": 5,
           "kind": "answer",
-          "text": "Placeholder answer hint for “Sticking point 9”. Replace this in data/."
+          "text": "Press the fish, then the beetle, the frog, the sunner (seal) and last the wahrk. Take care to pick the stone whose shape matches, as some look alike. A linking book appears."
+        }
+      ]
+    },
+    {
+      "id": "jungle-10",
+      "title": "The unfamiliar cell",
+      "vagueTitle": "Somewhere new",
+      "needsFirst": [
+        "jungle-9"
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "kind": "ready",
+          "text": "Save your game before you link through from the stone room. A wrong choice with a book here can end the game."
+        },
+        {
+          "level": 2,
+          "kind": "where",
+          "text": "Stay where you are and wait for your visitor. Read what you are given."
+        },
+        {
+          "level": 3,
+          "kind": "notice",
+          "text": "The journal holds more than a story. Look for a row of five numbers."
+        },
+        {
+          "level": 4,
+          "kind": "connect",
+          "text": "Copy those numbers into your notebook exactly. You will need them near the very end."
+        },
+        {
+          "level": 5,
+          "kind": "answer",
+          "text": "Do not use your own prison book; it is a trap. Read Catherine’s journal, copy the five numbers (they differ from game to game), and wait until the person returns with a linking book. Use it to go back, then retrace your way through the tunnel."
         }
       ]
     }
