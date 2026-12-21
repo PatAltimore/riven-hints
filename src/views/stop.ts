@@ -69,7 +69,7 @@ export function stopView(id: string): View | null {
       action = h('button', { type: 'button', class: 'secondary', onclick: () => { showAnswer = true; draw(); } }, 'Show the answer again');
     } else if (hint.level === seen + 1) {
       action = isAnswer
-        ? confirmButton('Show the full answer', 'Are you sure? This gives the exact steps.', 'Yes, show it', reveal)
+        ? confirmButton('Show the full answer', 'Are you sure? This gives away the whole solution.', 'Yes, show it', reveal)
         : h('button', { type: 'button', class: 'primary', onclick: reveal }, hint.level === 1 ? 'Show the first hint' : 'Show this hint');
     }
     return h('li', { class: 'hint locked' }, title, cover, action);

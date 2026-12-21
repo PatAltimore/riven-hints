@@ -33,7 +33,7 @@
         {
           "level": 5,
           "kind": "answer",
-          "text": "Set the lake valve to its middle position, in line with the middle pipe. At the boiler, turn off the heat, send power to the water control, turn the wheel to empty the tank, and switch the grate so it is out of your way. Guides order these differently, so if the door stays shut, check the heat, water and grate one at a time. Then go in, down the drain and along the pipe."
+          "text": "The goal: valve set, fire out, tank empty, grate clear. These are all switches that toggle, so set each to that state rather than pressing a fixed number of times.\n• Lake valve: in line with the middle pipe. A red light on the boiler door is reported to stay on while this is wrong.\n• Heat: off. No flames or roar.\n• Water: send power to the water control and turn the wheel until the tank is empty. If you see water, turn it the other way.\n• Grate: raised out of the way, so you can walk across inside. If it blocks you when the door opens, use the grate switch again.\nIf the door stays shut, check valve, heat and water one at a time, in that order. Then go in, down the drain and along the pipe."
         }
       ]
     },
@@ -103,7 +103,7 @@
         {
           "level": 5,
           "kind": "answer",
-          "text": "Find the lever or switch by the walkway that stops the fan. Climb into the duct and crawl through to the laboratory. Once inside, unlock the doors so you can return the easy way."
+          "text": "The goal is the fan standing still. If it is turning, use the lever or switch by the walkway once and check that it stops.\nThen climb into the duct and crawl through to the laboratory. Once inside, unlock the doors so you can return the easy way."
         }
       ]
     },

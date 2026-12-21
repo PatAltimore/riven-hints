@@ -33,7 +33,7 @@
         {
           "level": 5,
           "kind": "answer",
-          "text": "Press the rotation button 4 times, until you face a dark wall with a peephole. Look through it. Then leave and head down the far side of the hill."
+          "text": "What you are looking for: a dark wall with a peephole, seen through one of the room’s doorways.\n• Press the rotation button once, then check every doorway.\n• No peephole? Press once more and check again.\nThe room has only five positions, so within five presses you have seen them all, however many times you pressed before.\nWhen you find it, look through the peephole. Then leave and head down the far side of the hill."
         }
       ]
     },
@@ -103,7 +103,7 @@
         {
           "level": 5,
           "kind": "answer",
-          "text": "After your first 4 presses and the trip under the gate: go out, flip the switch you find, and press the rotation button 2 times. Go through, flip the next switch and press 2 more. Return to the first button and press 2 more. Guides order these steps a little differently, so if the bridge doesn’t appear, press once at a time and walk through to look."
+          "text": "Your goal is a doorway in the gold room that leads out to a bridge. You get there by opening new routes with switches, one at a time.\n• Press the rotation button once, then walk through each open doorway to see where it goes. Within five presses you have tried every position.\n• On the way, you should find a switch in the gold room and another at a back door. Flip each one when you first reach it, then try all five positions again.\n• Stuck after all five? A switch is probably the wrong way. Change one switch, then run through the five positions again."
         }
       ]
     },
@@ -138,7 +138,7 @@
         {
           "level": 5,
           "kind": "answer",
-          "text": "Follow the catwalk. At each pipe lever, switch it to the other pipe. At the pair of valves by the bridge, one guide turns the first left and the second right. Guides disagree on the exact number of levers, so switch each one you meet and check what has started to work."
+          "text": "The goal is steam reaching the things you want to move. Valves and levers toggle, so judge them by what they do, not by how often you have used them.\n• At the pair of valves by the bridge: one guide says the first should be turned left and the second right.\n• At each pipe lever: the pipe should end up feeding the side away from where it first pointed. Watch for where steam escapes.\n• After a change, check the bridge or lift you want. If nothing new works, put that one lever back before trying the next.\nGuides disagree on the exact number of levers, so this one may take some trial and error."
         }
       ]
     },
@@ -173,7 +173,7 @@
         {
           "level": 5,
           "kind": "answer",
-          "text": "In the side room, try the levers and switches by the seat and the red-and-gold viewer (guides disagree on which one does it). Then continue down the tunnel to the room of pillars, where the door should now be open. Press the blue button to call the vehicle. Once aboard, turn it around with the left control and go with the middle one."
+          "text": "The goal is for the large door at the end of the room of pillars to be open. Go and look first: it may already be.\n• If it is shut, go to the side room and change one control by the seat and the red-and-gold viewer (if there is a switch on the chair with a temple picture, it should be up).\n• Walk back and check the door. If it is still shut, undo that change and try the next control.\nGuides disagree on which control it is.\nOnce through, press the blue button to call the vehicle. Aboard, turn it around with the left control and go with the middle one."
         }
       ]
     },
@@ -208,7 +208,7 @@
         {
           "level": 5,
           "kind": "answer",
-          "text": "Turn the wheel at the end of the catwalk to raise the first section. Cross, turn left at the doorway out of the dome, and use the switch on the right to raise the bridge ahead. Go back across, take the opening on the right, and raise the last missing piece with the button by the door. Open the next door, go through the rotating room, press the rotation button once or twice until you line up with the raised ramp, and walk up."
+          "text": "The goal is every missing piece raised, so you can walk the whole way. Each control raises and lowers, so if a piece you fixed has dropped again, use its control once more.\n1. Turn the wheel at the end of the catwalk. The first section should now be in place.\n2. Cross, turn left at the doorway out of the dome, and use the switch on the right until the bridge ahead is up.\n3. Go back across, take the opening on the right, and use the button by the door until the last piece is up.\n4. Open the next door into the rotating room. Press the rotation button one press at a time, checking the doorways, until one lines up with the raised ramp (five positions at most). Walk up."
         }
       ]
     },
@@ -243,7 +243,7 @@
         {
           "level": 5,
           "kind": "answer",
-          "text": "Leave yellow out. Within each island’s square, counting rows from the top and columns from the left as the guide does: Temple green, row 1, column 1. Jungle red, row 2, column 4. Plateau orange, row 2, column 1. Crater purple, row 4, column 2. Prison blue, row 1, column 2. Then pull the lever and press the button it was covering. If nothing roars into life, check each spot against the map: the colour and spot details come from limited sources."
+          "text": "Each island’s big square should hold one marble, in the hole for its dome. Leave yellow out. Marbles can be picked up and moved, so fix any that are already placed.\nCount rows from the top and columns from the left, inside that island’s square:\n• Temple: green, row 1, column 1\n• Jungle: red, row 2, column 4\n• Plateau: orange, row 2, column 1\n• Crater: purple, row 4, column 2\n• Prison: blue, row 1, column 2\nThen pull the lever and press the button it was covering. If nothing roars into life, check each spot against your own map: these details come from limited sources."
         }
       ]
     },
@@ -311,7 +311,7 @@
         {
           "level": 5,
           "kind": "answer",
-          "text": "Enter the five numbers from Catherine’s journal (yours may differ from any guide), pressing each button as many times as its number, left to right. Pull the handle to open the cover. Release the pin on the left support, flip the right lever down, and press the button below it again and again until the glass breaks. If it won’t move, the power is off: go through the gold room towards the bridge, go down and under the gate, and pull the lever beyond it."
+          "text": "1. Set the five buttons to the numbers from Catherine’s journal, left to right (yours may differ from any guide). Each press counts upward, so compare what each button shows with your note and keep pressing until it matches.\n2. Pull the handle. The cover should open. If not, recheck the five numbers.\n3. Release the pin on the left support.\n4. The lever on the right should be down.\n5. Press the button below that lever again and again until the glass breaks.\nIf it will not move at all, the power is off: go through the gold room towards the bridge, go down and under the gate, and change the lever beyond it."
         }
       ]
     }

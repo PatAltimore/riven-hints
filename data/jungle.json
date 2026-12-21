@@ -66,7 +66,7 @@
         {
           "level": 5,
           "kind": "answer",
-          "text": "Guides disagree on the control: try the button by the light near the shrine, the top of the left post by the idol, and any button in the floor nearby. When the mouth opens, step into the lift."
+          "text": "The goal is the idol’s mouth open. If it already is, step into the lift.\nIf not, try one control, look at the mouth, and only then try the next: the button by the light near the shrine, the top of the left post by the idol, and any button in the floor nearby. These can close the mouth as well as open it. Guides disagree on which one it is."
         }
       ]
     },
@@ -99,7 +99,7 @@
         {
           "level": 5,
           "kind": "answer",
-          "text": "Sit, then use the left lever to rise. Use the right lever to close the opening at the bottom of the cage, then the left lever again to come back down."
+          "text": "The goal is for the opening at the bottom of the cage to be closed when you leave.\n• Sit, and use the left lever to rise.\n• Look below. If the opening is open, use the right lever once. If it is already closed, leave the right lever alone.\n• Use the left lever to come back down."
         }
       ]
     },
@@ -132,7 +132,7 @@
         {
           "level": 5,
           "kind": "answer",
-          "text": "Pull the lever on the left that lowers the vessel (guides place it by the vessel or by the fish-smoking oven). Then go round, down through the dried-out pool side, and climb aboard."
+          "text": "The goal is the vessel lowered into the water. Look at it first.\n• If it is still hanging, pull the lever on the left (guides place it by the vessel or by the fish-smoking oven) and check that it has gone down. If you pull again, it may go back up.\n• Once it is down, go round, down through the dried-out pool side, and climb aboard."
         }
       ]
     },
@@ -167,7 +167,7 @@
         {
           "level": 5,
           "kind": "answer",
-          "text": "The right lever moves you forward, the curved lever turns you around and the side-to-side lever picks the branch. Find the station with five switches and set all five up. Some may be up already. Visit the schoolroom as well before you take the gallows ride."
+          "text": "The right lever moves you forward, the curved lever turns you around and the side-to-side lever picks the branch at a fork.\nFind the station with five switches. All five should be up when you leave, so move only the ones that are down.\nVisit the schoolroom as well before you take the gallows ride."
         }
       ]
     },
